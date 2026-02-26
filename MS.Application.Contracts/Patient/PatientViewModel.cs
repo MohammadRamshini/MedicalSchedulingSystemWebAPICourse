@@ -1,0 +1,8 @@
+﻿namespace MS.Application.Contracts.Patient;
+
+public class PatientViewModel
+{
+    public int Id { get; set; }
+    public string FullName { get; set; }
+    public string PhoneNumber { get; set; }
+}

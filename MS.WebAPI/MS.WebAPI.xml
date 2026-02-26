@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>MS.WebAPI</name>
+    </assembly>
+    <members>
+        <member name="M:MS.WebAPI.Controllers.DoctorController.Get(System.Int32)">
+            <summary>
+            Get an doctor by id 
+            </summary>
+            <param name="id"> The id of the doctor you want to get </param>
+            <returns>An Doctor with id,fullname, specialty, medicalSystemNumber</returns>
+        </member>
+    </members>
+</doc>
